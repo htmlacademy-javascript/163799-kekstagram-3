@@ -1,7 +1,7 @@
 # Личный проект «Кекстаграм»
 
 * Студент: [Геннадий Кириченко](https://up.htmlacademy.ru/javascript-individual/3/user/163799).
-* Наставник: `Неизвестно`.
+* Наставник: [Анастасия Гущина](https://htmlacademy.ru/profile/vanastasiya).
 
 ---
 
