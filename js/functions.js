@@ -11,4 +11,5 @@ function isPalindrome(str) {
   return reversedStr === str;
 }
 
-console.log(isPalindrome('l oL'));
+checkMaxStringLength('Some string', 10);
+isPalindrome('l oL');
